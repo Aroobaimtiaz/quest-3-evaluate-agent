@@ -1,0 +1,11 @@
+question,expected_answer,agent_answer,correct,time_sec,cost_usd
+What is the capital of Pakistan?,Islamabad,Islamabad,Yes,0.21,0.01
+What is 5 + 7?,12,12,Yes,0.20,0.01
+What is the capital of France?,Paris,Paris,Yes,0.20,0.01
+What is 10 * 3?,30,30,Yes,0.20,0.01
+Who is the founder of Pakistan?,Quaid-e-Azam Muhammad Ali Jinnah,Quaid-e-Azam Muhammad Ali Jinnah,Yes,0.21,0.01
+What is the largest city of Pakistan?,Karachi,Karachi,Yes,0.20,0.01
+What is 100 - 25?,75,75,Yes,0.20,0.01
+What is the national language of Pakistan?,Urdu,Urdu,Yes,0.20,0.01
+What is 2 + 2?,4,4,Yes,0.20,0.01
+What is the currency of Pakistan?,Rupee,Rupee,Yes,0.21,0.01
